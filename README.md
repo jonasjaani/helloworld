@@ -10,3 +10,4 @@ I specialize in the Microsoft ecosystem—including Azure DevOps, Microsoft 365,
 @ Sogeti
 
 Jonas Jaani
+https://www.jonasjaani.se 
